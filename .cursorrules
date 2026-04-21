@@ -70,6 +70,9 @@ If an older planning doc, attached markdown, or alternate strategy file conflict
 
 then **the current repo conventions win** unless Jacob explicitly approves a migration.
 
+### MCP tools (intentional use)
+Use MCP integrations only when they **materially improve** the task; prefer repo truth and local commands first. For which servers to use, job-type priority, and cautions, see [`docs/agent/mcp-tool-usage.md`](docs/agent/mcp-tool-usage.md). Summary posture: [`AGENT_SYSTEM.md`](AGENT_SYSTEM.md). Avoid exploratory tool spam.
+
 ---
 
 ## 1. PROJECT OVERVIEW
